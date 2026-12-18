@@ -11,7 +11,7 @@
 import os, re, html
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE = 'https://brizymedia.github.io/eventus/'
+BASE = 'https://www.englishevent.co.kr/'
 BLOG = 'https://blog.naver.com/seoulite712/'
 E = html.escape
 

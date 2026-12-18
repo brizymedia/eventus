@@ -90,7 +90,7 @@
 
 1. 갤러리 항목을 고르고, 행사명을 넣고, 사진 1장만 골라 **갤러리에 올리기**
 2. "1장 올렸습니다" 가 나오면 성공입니다
-3. 1~2분 뒤 `https://brizymedia.github.io/eventus/index.html#works` 에서 확인
+3. 1~2분 뒤 `https://www.englishevent.co.kr/index.html#works` 에서 확인
    — 바로 안 보이면 새로고침(당겨서 새로고침) 한 번 해보세요
 
 ---

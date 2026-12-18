@@ -26,7 +26,7 @@ ADDR_S   = '서울 영등포구 당산로20길 3'
 TEL      = '010-3057-4863'
 EMAIL    = 'sh712@daum.net'
 REPO     = 'brizymedia/eventus'
-HOME     = 'https://brizymedia.github.io/eventus'
+HOME     = 'https://www.englishevent.co.kr'
 CODE_PRE = 'EV-'                                    # 계약 번호 앞글자
 BLOG     = 'https://blog.naver.com/seoulite712'
 
@@ -35,7 +35,7 @@ CONTRACT_URL = 'https://script.google.com/macros/s/AKfycbyDLg9TRli31IRh7f0chU0x9
 GALLERY_URL  = 'https://script.google.com/macros/s/AKfycbyxPhZLz_rBi1WI013DUlD0GOfnX9xnMtKoqPPb_-8WVXCYXOSPtICXnTsYc8aNmYzG/exec'   # 비밀번호는 서버 속성에만
 
 LOGO_FILE = 'assets/img/favicon.svg'                # 머리글에 쓰는 네모 마크
-MAIL_LOGO = 'https://brizymedia.github.io/eventus/assets/img/logo-able-white.png'   # 메일 머리(어두운 바탕용 흰 로고 PNG)
+MAIL_LOGO = 'https://www.englishevent.co.kr/assets/img/logo-able-white.png'   # 메일 머리(어두운 바탕용 흰 로고 PNG)
 STAMP     = 'assets/img/stamp-eventus.png'          # 대표 인감(투명 PNG). 파일이 없으면 「(인)」 자리만
 
 # 색: 큰길이벤트 주황 → 이벤투스 (바탕 = 와인 가장 어두운 색, 포인트 = 사이트 주황 #F0862A)

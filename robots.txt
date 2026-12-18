@@ -1,0 +1,10 @@
+# 대표님 전용 업무 화면은 검색에 나오지 않게 한다.
+User-agent: *
+Allow: /
+Disallow: /contract.html
+Disallow: /office.html
+Disallow: /schedule.html
+Disallow: /statement.html
+Disallow: /upload.html
+
+Sitemap: https://www.englishevent.co.kr/sitemap.xml

@@ -19,7 +19,7 @@ import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync, existsSync
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const SITE = 'https://brizymedia.github.io/eventus';   // 도메인을 붙이면 여기만 바꾼다
+export const SITE = 'https://www.englishevent.co.kr';   // 도메인을 붙이면 여기만 바꾼다
 export const BRAND = '영어행사 전문 이벤투스';
 const 쪽당 = 24;
 
